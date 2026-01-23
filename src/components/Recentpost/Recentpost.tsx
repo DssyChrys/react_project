@@ -11,7 +11,7 @@ export default function Recentpost() {
         <div className="article-r1">
           <img src="images\pic26-free-img-150x150.jpg" alt="" />
           <div className="description">
-            <a>Consectetuer vehicula ab</a>
+            <a href="https://google.com">Consectetuer vehicula ab</a>
             <p>In Kitchen,Lifestyle</p>
           </div>
         </div>
@@ -19,7 +19,7 @@ export default function Recentpost() {
         <div className="article-r2">
           <img src="images\hero01-free-img-150x150.jpg" alt=""/>
           <div className="description">
-            <a>Taciti hendrerit dis odit incident</a>
+            <a href="https://google.com" >Taciti hendrerit dis odit incident</a>
             <p>In Kitchen,Living Room,Reading Room</p>
           </div>
         </div>
@@ -27,7 +27,7 @@ export default function Recentpost() {
         <div className="article-r3">
           <img src="images\pic20-free-img-150x150.jpg" alt=""/>
           <div className="description">
-            <a>Sunt doloremque blandit inven</a>
+            <a href="https://google.com" >Sunt doloremque blandit inven</a>
             <p>In Living Room</p>
           </div>
         </div>
@@ -35,7 +35,7 @@ export default function Recentpost() {
         <div className="article-r4">
           <img src="images\hero01-free-img-150x150 (1).jpg" alt=""/>
           <div className="description">
-            <a>Fugit quaerat vulputé! Irure</a>
+            <a href="https://google.com" >Fugit quaerat vulputé! Irure</a>
             <p>In Living Room</p>
           </div>
         </div>
@@ -43,7 +43,7 @@ export default function Recentpost() {
         <div className="article-r5">
           <img src="images\sofa-with-pot-150x150.jpg" alt=""/>
           <div className="description">
-            <a>Litora aptent magnam laoreet!</a>
+            <a href="https://google.com" >Litora aptent magnam laoreet!</a>
             <p>In Living Room</p>
           </div>
         </div>
