@@ -12,6 +12,7 @@ const About = () => {
   <div className="d-flex flex-column flex-lg-row align-items-center">
     <div>
       <img
+        alt=''
         src={nice}
         className="img-fluid"
         style={{
@@ -42,6 +43,7 @@ const About = () => {
         <div className="logo2">
             <div>
                 <img
+                      alt=''
                     src="/image/logo2.png"
                     style={{ width: "100%", height: "100%", objectFit: "cover", margin:"0", marginBottom:"0px"}}
 

@@ -14,7 +14,7 @@ function Consectetuer(props: ConsectetuerProps) {
             <p className='nov'>{props.content2}</p>
             <span className='consec'>
             
-                <img className="img" src={props.img}/>
+                <img className="img" alt='' src={props.img}/>
                 </span>
                 <div className='cont2'>
                 <p>{props.content3}</p>
