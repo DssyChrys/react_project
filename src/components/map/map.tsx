@@ -1,5 +1,4 @@
-import React from "react";
-import { MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
+import { MapContainer, Marker, Popup, TileLayer} from "react-leaflet";
 export default function Map() {
   return (
     <MapContainer center={[6.3703, 2.3912]} zoom={13} scrollWheelZoom={true} style={{ height: "700px", width: "100%" }}>

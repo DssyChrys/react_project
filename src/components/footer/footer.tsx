@@ -17,16 +17,16 @@ export default function Footer(){
                     <h1>SOCIAL</h1>
                     <div>
                             <div className="social-icons">
-                                <a href="#" className="icon">
+                                <a href="https://facebook.com" className="icon">
                                     <img src="/images/facebook.png" alt="Facebook" />
                                 </a>
-                                <a href="#" className="icon">
+                                <a href="https://facebook.com" className="icon">
                                     <img src="/images/twitter.png" alt="Twitter" />
                                 </a>
-                                <a href="#" className="icon">
+                                <a href="https://facebook.com" className="icon">
                                     <img src="/images/instagram.png" alt="Instagram" />
                                 </a>
-                                <a href="#" className="icon">
+                                <a href="https://facebook.com" className="icon">
                                     <img src="/images/pinterest.png" alt="Pinterest" />
                                 </a>
                             </div>
